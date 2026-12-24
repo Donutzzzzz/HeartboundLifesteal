@@ -1,0 +1,10 @@
+name: HeartboundLifesteal
+version: 1.0.0
+author: OpenAI
+description: Classic Lifesteal with craftable Revive Beacons.
+main: com.heartbound.lifesteal.HeartboundLifesteal
+api-version: '1.21.11'
+commands:
+  revive:
+    description: Use a Revive Beacon to revive an eliminated player.
+    usage: /revive <player>
